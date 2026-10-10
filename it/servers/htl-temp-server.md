@@ -2,7 +2,7 @@
 title: Temporary HTL Server
 description: Temporary HTL server — a laptop running Ubuntu Server hosting the InvenTree backend and stock management frontend.
 published: true
-date: 2026-06-01T05:42:59.300Z
+date: 2026-10-10T18:07:02.409Z
 tags: 
 editor: markdown
 dateCreated: 2026-06-01T05:42:59.300Z
@@ -33,6 +33,8 @@ Password: see [HTL Passwords](/volunteers/htl-passwords) (guest)
 ## Maintainers
 
 Maintainers are listed in the relevant **GitHub repositories** under the [maakleerplek](https://github.com/maakleerplek) organisation. For urgent issues, post in the HTL WhatsApp group.
+
+Want to help develop the server or the stock system? Contact the current **stock manager** or **IT**.
 
 ## See Also
 
