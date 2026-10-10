@@ -2,7 +2,7 @@
 title: Stock Management System
 description: Overview of the HTL stock system — InvenTree backend, volunteer frontend, TV display, and barcode scanner interface.
 published: true
-date: 2026-10-10T17:10:15.089Z
+date: 2026-10-10T18:06:59.601Z
 tags: htl, stock, inventree, barcode
 editor: markdown
 dateCreated: 2026-05-31T21:56:20.155Z
@@ -168,6 +168,8 @@ As a volunteer, you can help improve the stock system. The code lives on GitHub:
 - [maakleerplek/Interface-stock](https://github.com/maakleerplek/Interface-stock)
 
 To get access, request to join the [maakleerplek GitHub team](https://github.com/maakleerplek) or message one of the **admins listed in the GitHub repository** (check the README or the team page). Once added you can contribute via pull requests.
+
+Want to help develop the stock system or the server? Contact the current **stock manager** or **IT** first. They can give you access, the API token and the `.env` values.
 
 ---
 
