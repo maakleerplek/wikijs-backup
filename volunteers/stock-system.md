@@ -2,10 +2,10 @@
 title: Stock Management System
 description: Overview of the HTL stock system — InvenTree backend, volunteer frontend, TV display, and barcode scanner interface.
 published: true
-date: 2026-05-15T17:42:21.780Z
+date: 2026-10-10T17:10:15.089Z
 tags: htl, stock, inventree, barcode
 editor: markdown
-dateCreated: 2026-05-07T19:23:59.138Z
+dateCreated: 2026-05-31T21:56:20.155Z
 ---
 
 # Stock Management System
@@ -108,7 +108,7 @@ sudo systemctl restart inventree-scanner.service
 | Variable | Value |
 |---|---|
 | `INVENTREE_URL` | `http://10.72.3.68:80` |
-| `INVENTREE_TOKEN` | see [HTL Passwords](/volunteers/htl-passwords) |
+| `INVENTREE_TOKEN` | only in the Interface-stock `.env` on the Pi |
 | `VITE_PAYMENT_NAME` | `Hightechlab/Maakleerplek` |
 | `VITE_PAYMENT_IBAN` | see [HTL Passwords](/volunteers/htl-passwords) |
 | `HTL_NAME` | `HTL Makerspace` |
