@@ -2,10 +2,10 @@
 title: HTL-Passwords
 description: all relevent passwords for the lab
 published: true
-date: 2026-05-12T14:05:07.870Z
+date: 2026-10-10T17:10:11.895Z
 tags: 
 editor: markdown
-dateCreated: 2026-04-07T12:58:22.924Z
+dateCreated: 2026-05-31T21:56:09.385Z
 ---
 
 ## All Passwords
@@ -17,7 +17,6 @@ dateCreated: 2026-04-07T12:58:22.924Z
 | InvenTree (stock database) | HTL | 3EmmertjesWater | [http://10.72.3.68:80](http://10.72.3.68:80) |
 | Temporary HTL Server (SSH) | htl-tempserver | guest | `ssh htl-tempserver@10.72.3.68` — see [Temporary HTL Server](/it/htl-temp-server) |
 | NAS (network attacked drive) | visitor | Guest | *Use to share files between all pc's on HTL* |
-| Raspberry Pi (SSH) | pi | 3emmertjeswater | `ssh pi@10.72.3.106` |
-| InvenTree API token (Interface-stock) | — | inv-694b1b9d546f8c1a8cb8f4ac9006954ddb70e5d3-20260430 | Used in Interface-stock `.env` as `INVENTREE_TOKEN` |
+| Raspberry Pi (SSH) | pi | 3emmertjeswater | `ssh pi@10.72.3.105` |
 | HTL Payment IBAN (Wero/EPC QR) | — | BE90737055550832 | Maakleerplek VZW — used in Interface-stock `.env` as `VITE_PAYMENT_IBAN` |
 | Lock Case | — | 007 | ![lock case](/u/lock-case.jpeg =200x) |
