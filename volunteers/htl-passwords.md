@@ -2,7 +2,7 @@
 title: HTL-Passwords
 description: all relevent passwords for the lab
 published: true
-date: 2026-10-10T17:10:11.895Z
+date: 2026-10-10T18:07:05.253Z
 tags: 
 editor: markdown
 dateCreated: 2026-05-31T21:56:09.385Z
@@ -20,3 +20,6 @@ dateCreated: 2026-05-31T21:56:09.385Z
 | Raspberry Pi (SSH) | pi | 3emmertjeswater | `ssh pi@10.72.3.105` |
 | HTL Payment IBAN (Wero/EPC QR) | — | BE90737055550832 | Maakleerplek VZW — used in Interface-stock `.env` as `VITE_PAYMENT_IBAN` |
 | Lock Case | — | 007 | ![lock case](/u/lock-case.jpeg =200x) |
+
+> Want to help develop the stock system or the server? Contact the current **stock manager** or **IT** for the API token and other development credentials.
+{.is-info}
